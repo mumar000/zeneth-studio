@@ -12,7 +12,7 @@ const videos = {
     type: "video",
     id: "voyager",
     name: "Voyager Supplements",
-    src: "/testimonial-1-web.mp4",
+    src: "/testimonial-1-web.mp4?v=20261212",
     poster: "/testimonials/voyager-poster.webp",
     logo: { src: "/voyager-supplements-logo.png", alt: "Voyager Supplements" },
   },
@@ -20,7 +20,7 @@ const videos = {
     type: "video",
     id: "jack-patel",
     name: "Jack Patel",
-    src: "/jack-patel-testimonial.mp4",
+    src: "/jack-patel-testimonial.mp4?v=20261212",
     poster: "/testimonials/jack-patel-poster.webp",
   },
 };

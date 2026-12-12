@@ -15,7 +15,7 @@ import { ArrowUpRight, Maximize2, X } from "lucide-react";
 const VIDEOS = [
   {
     id: 1,
-    src: "/testimonial-1-web.mp4",
+    src: "/testimonial-1-web.mp4?v=20261212",
     poster: null,
     name: "Voyager Supplements",
     logo: {
@@ -25,7 +25,7 @@ const VIDEOS = [
   },
   {
     id: 2,
-    src: "/jack-patel-testimonial.mp4",
+    src: "/jack-patel-testimonial.mp4?v=20261212",
     poster: null,
     name: "Jack Patel",
   },
