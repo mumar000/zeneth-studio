@@ -43,7 +43,7 @@ export default function LetsGrubCaseStudyPage() {
             title: "Let’s Grub",
             description,
             path,
-            image: "/works/lets-grub/hero/hero-4x.png",
+            image: "/works/lets-grub/hero/hero-4x.webp",
             services: ["Brand Identity", "Art Direction", "Digital Product"],
           }),
           breadcrumbSchema([

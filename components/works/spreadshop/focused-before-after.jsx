@@ -44,7 +44,7 @@ export default function FocusedBeforeAfter() {
             data-node-id="10:230"
           >
             <Image
-              src="/works/spreadshop/focused-before.png"
+              src="/works/spreadshop/focused-before.webp"
               alt="Spreadshop storefront before the redesign"
               fill
               quality={90}
@@ -63,7 +63,7 @@ export default function FocusedBeforeAfter() {
             data-node-id="10:231"
           >
             <Image
-              src="/works/spreadshop/focused-after.png"
+              src="/works/spreadshop/focused-after.webp"
               alt="Spreadshop storefront after the redesign"
               fill
               quality={90}

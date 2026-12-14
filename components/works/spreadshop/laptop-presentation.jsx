@@ -11,7 +11,7 @@ export default function LaptopPresentation() {
         data-node-id="1:285"
       >
         <Image
-          src="/works/spreadshop/laptop-presentation.png"
+          src="/works/spreadshop/laptop-presentation.webp"
           alt="Spreadshop dashboard presented on a laptop"
           fill
           quality={90}

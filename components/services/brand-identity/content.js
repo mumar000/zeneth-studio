@@ -37,7 +37,7 @@ export const work = [
     title: "Let's Grub",
     tags: "Logo · Mascot · Guidelines",
     href: "/works/lets-grub",
-    image: "/works/lets-grub/hero/hero-4x.png",
+    image: "/works/lets-grub/hero/hero-4x.webp",
     alt: "Let's Grub brand identity",
     wide: true,
   },

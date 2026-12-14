@@ -37,7 +37,7 @@ const services = [
     title: "Web Development",
     text: "Built exactly like the design, then launched.",
     tags: ["Webflow", "Shopify", "WordPress"],
-    media: { type: "image", src: "/works/spreadshop/hero.png", alt: "Spreadshop storefront build" },
+    media: { type: "image", src: "/works/spreadshop/hero.webp", alt: "Spreadshop storefront build" },
   },
 ];
 

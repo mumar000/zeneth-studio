@@ -55,7 +55,7 @@ export default function BriefBeneath() {
         data-node-id="52:358"
       >
         <Image
-          src="/arpm-2.png"
+          src="/arpm-2.webp"
           alt="The redesigned ARPM property search displayed on a Mac Studio monitor"
           fill
           quality={90}

@@ -68,7 +68,7 @@ export default function MascotGuidelines() {
           className="order-2 mt-12 flex items-center lg:order-1 lg:mt-0 lg:overflow-hidden"
         >
           <Image
-            src="/works/lets-grub/mascot-guidelines/dos-examples-4x.png"
+            src="/works/lets-grub/mascot-guidelines/dos-examples-4x.webp"
             alt="Correct Genie usage in the Let's Grub app and a social campaign"
             width={4687}
             height={3000}
@@ -137,7 +137,7 @@ export default function MascotGuidelines() {
             className="row-span-2 flex items-center justify-center overflow-hidden rounded-[14px] bg-[#0abaf4]"
           >
             <Image
-              src="/works/lets-grub/mascot-guidelines/donts-center-4x.png"
+              src="/works/lets-grub/mascot-guidelines/donts-center-4x.webp"
               alt="Genie illustration shown with an unsuitable crop"
               width={1919}
               height={2007}
@@ -160,7 +160,7 @@ export default function MascotGuidelines() {
             className="flex aspect-[404/406] items-center justify-center overflow-hidden rounded-[14px] bg-[#ff383c] lg:mr-[22px]"
           >
             <Image
-              src="/works/lets-grub/mascot-guidelines/donts-bottom-4x.png"
+              src="/works/lets-grub/mascot-guidelines/donts-bottom-4x.webp"
               alt="Distorted Genie illustration demonstrating incorrect usage"
               width={1121}
               height={1514}

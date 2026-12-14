@@ -5,12 +5,12 @@ import { motion, useReducedMotion } from "framer-motion";
 
 const ease = [0.22, 1, 0.36, 1];
 const phones = [
-  ["phone-1.png", "ARPM property search on mobile"],
-  ["phone-2.png", "ARPM property detail on mobile"],
-  ["phone-3.png", "ARPM leasing experience on mobile"],
-  ["phone-4.png", "ARPM property listing interface on mobile"],
-  ["phone-5.png", "ARPM property listing detail on mobile"],
-  ["phone-6.png", "ARPM mobile application flow"],
+  ["phone-1.webp", "ARPM property search on mobile"],
+  ["phone-2.webp", "ARPM property detail on mobile"],
+  ["phone-3.webp", "ARPM leasing experience on mobile"],
+  ["phone-4.webp", "ARPM property listing interface on mobile"],
+  ["phone-5.webp", "ARPM property listing detail on mobile"],
+  ["phone-6.webp", "ARPM mobile application flow"],
 ];
 
 export default function Outcome() {

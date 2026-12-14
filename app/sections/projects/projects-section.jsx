@@ -16,7 +16,7 @@ export default function FeaturedProjectsSection() {
     {
       name: "ARPM",
       href: "/works/arpm",
-      image: "/works/arpm/hero/hero-card-2x.png",
+      image: "/works/arpm/hero/hero-card-2x.webp",
       year: "",
       category: "Interface + Development",
       description:
@@ -42,7 +42,7 @@ export default function FeaturedProjectsSection() {
     {
       name: "Let's Grub",
       href: "/works/lets-grub",
-      image: "/works/lets-grub/hero/hero-4x.png",
+      image: "/works/lets-grub/hero/hero-4x.webp",
       year: "",
       category: "Brand Identity",
       description: "A social dining identity built around shared discovery.",

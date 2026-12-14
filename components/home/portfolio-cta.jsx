@@ -9,7 +9,7 @@ import { ArrowUpRight } from "lucide-react";
 
 const PROJECT_IMAGES = [
   {
-    src: "/works/spreadshop/hero.png",
+    src: "/works/spreadshop/hero.webp",
     alt: "Spreadshop project",
     name: "Spreadshop",
     href: "/works/spreadshop",
@@ -23,7 +23,7 @@ const PROJECT_IMAGES = [
     w: 420,
   },
   {
-    src: "/works/arpm/hero/hero-card-2x.png",
+    src: "/works/arpm/hero/hero-card-2x.webp",
     alt: "ARPM project",
     name: "ARPM",
     href: "/works/arpm",
@@ -37,7 +37,7 @@ const PROJECT_IMAGES = [
     w: 400,
   },
   {
-    src: "/works/lets-grub/hero/hero-4x.png",
+    src: "/works/lets-grub/hero/hero-4x.webp",
     alt: "Let's Grub project",
     name: "Let's Grub",
     href: "/works/lets-grub",

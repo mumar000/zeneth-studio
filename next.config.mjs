@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
+    // Images are pre-compressed WebP in /public; serve them straight from the CDN
+    // instead of Vercel Image Optimization (which has a usage quota).
+    unoptimized: true,
     minimumCacheTTL: 604800,
     qualities: [45, 55, 65, 70, 75, 90],
   },

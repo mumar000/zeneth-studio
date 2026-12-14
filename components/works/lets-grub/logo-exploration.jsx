@@ -5,37 +5,37 @@ import { motion, useReducedMotion } from "framer-motion";
 
 const concepts = [
   {
-    src: "/works/lets-grub/logo-exploration/concept-01.png",
+    src: "/works/lets-grub/logo-exploration/concept-01.webp",
     width: 3611,
     height: 3041,
     nodeId: "202:5191",
   },
   {
-    src: "/works/lets-grub/logo-exploration/concept-02.png",
+    src: "/works/lets-grub/logo-exploration/concept-02.webp",
     width: 3611,
     height: 3041,
     nodeId: "202:5194",
   },
   {
-    src: "/works/lets-grub/logo-exploration/concept-03.png",
+    src: "/works/lets-grub/logo-exploration/concept-03.webp",
     width: 3611,
     height: 3468,
     nodeId: "202:5192",
   },
   {
-    src: "/works/lets-grub/logo-exploration/concept-04.png",
+    src: "/works/lets-grub/logo-exploration/concept-04.webp",
     width: 3611,
     height: 3468,
     nodeId: "202:5195",
   },
   {
-    src: "/works/lets-grub/logo-exploration/concept-05.png",
+    src: "/works/lets-grub/logo-exploration/concept-05.webp",
     width: 3611,
     height: 3035,
     nodeId: "202:5193",
   },
   {
-    src: "/works/lets-grub/logo-exploration/concept-06.png",
+    src: "/works/lets-grub/logo-exploration/concept-06.webp",
     width: 3611,
     height: 3035,
     nodeId: "202:5196",

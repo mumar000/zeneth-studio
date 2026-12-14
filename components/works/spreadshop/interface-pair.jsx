@@ -2,14 +2,14 @@ import Image from "next/image";
 
 const interfaces = [
   {
-    src: "/works/spreadshop/interface-hero.png",
+    src: "/works/spreadshop/interface-hero.webp",
     alt: "Spreadshop redesigned storefront hero with creator merchandise",
     frameNode: "1:65",
     borderNode: "1:66",
     imageNode: "1:305",
   },
   {
-    src: "/works/spreadshop/interface-process.png",
+    src: "/works/spreadshop/interface-process.webp",
     alt: "Spreadshop redesigned storefront explaining how the platform works",
     frameNode: "1:67",
     borderNode: "1:68",

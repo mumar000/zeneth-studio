@@ -44,7 +44,7 @@ export default function ArpmCaseStudyPage() {
             title: "Associated Realty Property Management",
             description,
             path,
-            image: "/works/arpm/hero/hero-card-2x.png",
+            image: "/works/arpm/hero/hero-card-2x.webp",
             services: ["Interface Design", "Web Development"],
           }),
           breadcrumbSchema([

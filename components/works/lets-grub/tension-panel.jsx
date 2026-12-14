@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 
-const PHONE_IMAGE = "/works/lets-grub/tension/phone-crop-4x-hd.png";
+const PHONE_IMAGE = "/works/lets-grub/tension/phone-crop-4x-hd.webp";
 
 export default function TensionPanel() {
   const shouldReduceMotion = useReducedMotion();

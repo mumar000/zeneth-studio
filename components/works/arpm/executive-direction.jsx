@@ -52,7 +52,7 @@ export default function ExecutiveDirection() {
             className="min-w-[940px] min-[1280px]:min-w-0"
           >
             <Image
-              src="/works/arpm/executive-direction/approved-screens-4x.png"
+              src="/works/arpm/executive-direction/approved-screens-4x.webp"
               alt="The executive-approved ARPM website direction displayed across the complete Figma presentation"
               width={6944}
               height={1115}

@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 
-const HERO_IMAGE = "/works/spreadshop/hero-hd.png";
+const HERO_IMAGE = "/works/spreadshop/hero-hd.webp";
 
 export default function SpreadshopHero() {
   const shouldReduceMotion = useReducedMotion();

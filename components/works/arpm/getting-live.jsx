@@ -6,11 +6,11 @@ import { motion, useReducedMotion } from "framer-motion";
 const ease = [0.22, 1, 0.36, 1];
 
 const stages = [
-  { number: "01", title: "DESIGN APPROVED", description: "Real Content in Figma", image: "/works/arpm/getting-live/design-approved.png", imageWidth: 1132, imageHeight: 672, imageClass: "left-[9.7%] top-[25.3%] w-[83%]" },
+  { number: "01", title: "DESIGN APPROVED", description: "Real Content in Figma", image: "/works/arpm/getting-live/design-approved.webp", imageWidth: 1132, imageHeight: 672, imageClass: "left-[9.7%] top-[25.3%] w-[83%]" },
   { number: "02", title: "LEGACY BRIDGE", description: "Old and new data aligned", diagram: "bridge" },
   { number: "03", title: "PLUGIN MIGRATION", description: "Size wall and failed unpack", diagram: "migration" },
   { number: "04", title: "HOST-NATIVE PUSH", description: "Dev mirrored to production", diagram: "push" },
-  { number: "05", title: "ARPM.COM", description: "Polished Through July", image: "/works/arpm/getting-live/arpm-live.png", imageWidth: 1208, imageHeight: 736, logo: "/works/arpm/getting-live/wordpress.png", imageClass: "left-[5.5%] top-[24%] w-[89%]" },
+  { number: "05", title: "ARPM.COM", description: "Polished Through July", image: "/works/arpm/getting-live/arpm-live.webp", imageWidth: 1208, imageHeight: 736, logo: "/works/arpm/getting-live/wordpress.png", imageClass: "left-[5.5%] top-[24%] w-[89%]" },
 ];
 
 function Pill({ children, dark = false, maroon = false }) {

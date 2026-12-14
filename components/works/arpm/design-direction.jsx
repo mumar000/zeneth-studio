@@ -112,7 +112,7 @@ export default function DesignDirection() {
           data-node-id="69:121"
         >
           <Image
-            src="/works/arpm/design-direction/ipad-hands-4x.png"
+            src="/works/arpm/design-direction/ipad-hands-4x.webp"
             alt="The modern ARPM leasing experience displayed on an iPad held in two hands"
             fill
             quality={90}

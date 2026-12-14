@@ -1,12 +1,12 @@
 import Image from "next/image";
 
 const screens = [
-  { src: "/works/spreadshop/mobile-01.png", nodeId: "1:249" },
-  { src: "/works/spreadshop/mobile-02.png", nodeId: "7:33" },
-  { src: "/works/spreadshop/mobile-03.png", nodeId: "7:40" },
-  { src: "/works/spreadshop/mobile-04.png", nodeId: "7:47" },
-  { src: "/works/spreadshop/mobile-05.png", nodeId: "7:54" },
-  { src: "/works/spreadshop/mobile-06.png", nodeId: "7:73" },
+  { src: "/works/spreadshop/mobile-01.webp", nodeId: "1:249" },
+  { src: "/works/spreadshop/mobile-02.webp", nodeId: "7:33" },
+  { src: "/works/spreadshop/mobile-03.webp", nodeId: "7:40" },
+  { src: "/works/spreadshop/mobile-04.webp", nodeId: "7:47" },
+  { src: "/works/spreadshop/mobile-05.webp", nodeId: "7:54" },
+  { src: "/works/spreadshop/mobile-06.webp", nodeId: "7:73" },
 ];
 
 export default function MobileInterfaceGallery() {

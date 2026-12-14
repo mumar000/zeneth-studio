@@ -6,24 +6,24 @@ import { motion, useReducedMotion } from "framer-motion";
 const rows = [
   [
     {
-      src: "/works/lets-grub/imagery/social-circle-4x.png",
+      src: "/works/lets-grub/imagery/social-circle-4x.webp",
       alt: "Friends smiling together in a circle",
       nodeId: "204:6261",
     },
     {
-      src: "/works/lets-grub/imagery/table-toast-4x.png",
+      src: "/works/lets-grub/imagery/table-toast-4x.webp",
       alt: "Friends sharing a toast over food outdoors",
       nodeId: "204:6263",
     },
   ],
   [
     {
-      src: "/works/lets-grub/imagery/group-table-4x.png",
+      src: "/works/lets-grub/imagery/group-table-4x.webp",
       alt: "Friends enjoying food and conversation around a table",
       nodeId: "204:6264",
     },
     {
-      src: "/works/lets-grub/imagery/dinner-conversation-4x.png",
+      src: "/works/lets-grub/imagery/dinner-conversation-4x.webp",
       alt: "Friends laughing together over dinner",
       nodeId: "204:6262",
     },

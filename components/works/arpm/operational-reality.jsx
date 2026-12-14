@@ -44,7 +44,7 @@ export default function OperationalReality() {
           data-node-id="69:49"
         >
           <Image
-            src="/works/arpm/operational-reality/legacy-top-4x.png"
+            src="/works/arpm/operational-reality/legacy-top-4x.webp"
             alt="The upper portion of ARPM's legacy rentals website"
             fill
             quality={90}
@@ -62,7 +62,7 @@ export default function OperationalReality() {
           data-node-id="69:48"
         >
           <Image
-            src="/works/arpm/operational-reality/legacy-bottom-4x.png"
+            src="/works/arpm/operational-reality/legacy-bottom-4x.webp"
             alt="The lower listings and operational footer of ARPM's legacy website"
             fill
             quality={90}

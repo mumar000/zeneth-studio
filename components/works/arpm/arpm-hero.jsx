@@ -63,7 +63,7 @@ export default function ArpmHero() {
         data-node-id="63:31"
       >
         <Image
-          src="/works/arpm/hero/ipad-hands-4x.png"
+          src="/works/arpm/hero/ipad-hands-4x.webp"
           alt="Hands holding an iPad displaying the redesigned Associated Realty Property Management website"
           width={5072}
           height={3084}

@@ -59,7 +59,7 @@ export default function SearchProduct() {
         </motion.div>
 
         <SearchVisual
-          src="/works/arpm/search-product/search-results-4x.png"
+          src="/works/arpm/search-product/search-results-4x.webp"
           alt="The redesigned ARPM property search showing honest filters and available inventory"
           caption="Intent and filters work together Property type, location, bedrooms, pricing, features, and availability."
           reducedMotion={shouldReduceMotion}
@@ -67,7 +67,7 @@ export default function SearchProduct() {
         />
 
         <SearchVisual
-          src="/works/arpm/search-product/property-detail-4x.png"
+          src="/works/arpm/search-product/property-detail-4x.webp"
           alt="An ARPM property page showing bedroom ranges and recovered floorplan information"
           caption="Ranges instead of misleading first values. A building with one, two, and three bedroom plans displays and filters as one through three."
           reducedMotion={shouldReduceMotion}

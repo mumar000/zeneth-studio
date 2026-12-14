@@ -48,7 +48,7 @@ export default function SpreadshopCaseStudyPage() {
             title: "Spreadshop",
             description,
             path,
-            image: "/works/spreadshop/hero.png",
+            image: "/works/spreadshop/hero.webp",
             services: ["Product Design", "User Research", "Web Design", "E-commerce"],
           }),
           breadcrumbSchema([

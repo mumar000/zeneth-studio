@@ -2,28 +2,28 @@ import Image from "next/image";
 
 const pages = [
   {
-    src: "/works/spreadshop/support-create-merch.png",
+    src: "/works/spreadshop/support-create-merch.webp",
     alt: "Spreadshop Create Merch page",
     nodeId: "7:116",
     width: 900,
     height: 3764,
   },
   {
-    src: "/works/spreadshop/support-help-center.png",
+    src: "/works/spreadshop/support-help-center.webp",
     alt: "Spreadshop Help Center page",
     nodeId: "7:117",
     width: 901,
     height: 2718,
   },
   {
-    src: "/works/spreadshop/support-free-shop.png",
+    src: "/works/spreadshop/support-free-shop.webp",
     alt: "Spreadshop Free Merch Shop page",
     nodeId: "7:115",
     width: 900,
     height: 4228,
   },
   {
-    src: "/works/spreadshop/support-products.png",
+    src: "/works/spreadshop/support-products.webp",
     alt: "Spreadshop Products page",
     nodeId: "7:114",
     width: 900,

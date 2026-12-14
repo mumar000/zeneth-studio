@@ -58,7 +58,7 @@ export default function ClientReaction() {
         data-node-id="70:132"
       >
         <Image
-          src="/arpm-1.png"
+          src="/arpm-1.webp"
           alt="The approved ARPM mobile About page displayed in an iPhone mockup"
           fill
           quality={90}

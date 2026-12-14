@@ -39,7 +39,7 @@ export default function HomepageShowcase() {
             data-node-id="10:145"
           >
             <Image
-              src="/works/spreadshop/homepage-mobile-enhanced.png"
+              src="/works/spreadshop/homepage-mobile-enhanced.webp"
               alt="Complete Spreadshop mobile homepage design"
               fill
               unoptimized
@@ -48,7 +48,7 @@ export default function HomepageShowcase() {
             />
           </figure>
 
-          <a href="/works/spreadshop/homepage-mobile-enhanced.png" target="_blank" rel="noopener noreferrer" className="-mt-5 text-center font-mono text-xs uppercase tracking-[0.08em] text-[#1e1e1e] underline underline-offset-4 md:hidden">
+          <a href="/works/spreadshop/homepage-mobile-enhanced.webp" target="_blank" rel="noopener noreferrer" className="-mt-5 text-center font-mono text-xs uppercase tracking-[0.08em] text-[#1e1e1e] underline underline-offset-4 md:hidden">
             View full mobile design ↗
           </a>
 
@@ -57,7 +57,7 @@ export default function HomepageShowcase() {
             data-node-id="7:29"
           >
             <Image
-              src="/works/spreadshop/homepage-desktop-enhanced.png"
+              src="/works/spreadshop/homepage-desktop-enhanced.webp"
               alt="Complete Spreadshop desktop homepage design"
               fill
               unoptimized
@@ -65,7 +65,7 @@ export default function HomepageShowcase() {
               className="object-cover object-top"
             />
           </figure>
-          <a href="/works/spreadshop/homepage-desktop-enhanced.png" target="_blank" rel="noopener noreferrer" className="-mt-5 text-center font-mono text-xs uppercase tracking-[0.08em] text-[#1e1e1e] underline underline-offset-4 md:hidden">
+          <a href="/works/spreadshop/homepage-desktop-enhanced.webp" target="_blank" rel="noopener noreferrer" className="-mt-5 text-center font-mono text-xs uppercase tracking-[0.08em] text-[#1e1e1e] underline underline-offset-4 md:hidden">
             View full desktop design ↗
           </a>
         </div>
